@@ -7,27 +7,6 @@ A random dog and cat image generator inspired by the ugly-avatar project. This p
 - **Dog & Cat mode**: Toggle between generating dogs and cats
 - **Random generation**: Each animal is unique with fully randomized features using continuous parameters
 - **Multiple poses**: Standing, Sitting, Lying down (with natural variation)
-- **Dog characteristics**:
-  - Head shapes with continuous variation (short to long snouts)
-  - Ears with continuous parameters (floppy to pointy, can be asymmetric)
-  - Expressive eyes with randomized pupils and sizes
-  - Nose sizes based on snout length
-  - Mouth expressions with continuous variation (closed smile to open with tongue)
-  - Full body with legs adapted to pose
-  - Tail with continuous direction and curve parameters
-  - Fur patterns (spots, patches) - constrained within head contour
-  - Fluffy fur effect with random fur lines
-  - 20+ fur color variations
-
-- **Cat characteristics**:
-  - Rounder head with shorter snout
-  - Triangular, pointy ears
-  - Larger, rounder eyes
-  - Small triangular nose
-  - W-shaped or small curved mouth
-  - Whiskers (cat's signature feature)
-  - Same body variety as dogs
-  - All features use continuous random parameters
 
 - **Hand-drawn style**: Uses SVG filters to create a fuzzy, hand-drawn effect
 - **Keyboard shortcuts**:
@@ -107,7 +86,7 @@ Visit: https://hotea.github.io/ugly-dogcat/
 
 ## Credits
 
-Algorithm and drawing style inspired by [ugly-avatar](../ugly-avatar).
+Algorithm and drawing style inspired by [ugly-avatar](https://github.com/txstc55/ugly-avatar).
 
 ## License
 
