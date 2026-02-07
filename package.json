@@ -1,0 +1,32 @@
+{
+  "name": "ugly-dogcat",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "https://hotea.github.io/ugly-dogcat",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "author": {
+    "name": "hotea",
+    "email": "oksukai@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hotea/ugly-dogcat.git"
+  },
+  "dependencies": {
+    "vue": "^3.2.13"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "~5.0.0",
+    "gh-pages": "^6.3.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}
