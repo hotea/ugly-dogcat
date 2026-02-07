@@ -89,6 +89,22 @@ npm run serve
 npm run build
 ```
 
+## Deploy to GitHub Pages
+
+Deploy using npm script:
+```bash
+npm run deploy
+```
+
+Or use the deploy script:
+```bash
+./deploy.sh
+```
+
+## Live Demo
+
+Visit: https://hotea.github.io/ugly-dogcat/
+
 ## Credits
 
 Algorithm and drawing style inspired by [ugly-avatar](../ugly-avatar).
